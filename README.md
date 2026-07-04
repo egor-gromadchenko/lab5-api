@@ -21,12 +21,3 @@ python main.py
 ```bash
 curl "http://127.0.0.1:5000/calculate?method=jacobi&x1=0&x2=0&x3=0"
 ```
-
-## JSON POST-запит
-
-```bash
-curl -X POST http://127.0.0.1:5000/calculate \
--H "Content-Type: application/json" \
--d '{"method":"jacobi","x0":[0,0,0]}'
-```
-
